@@ -15,7 +15,7 @@ int main(){
         hra = salary*0.20;
         da = salary *.80;
 
-    } else if( salary > 10000 && salary <=20000){
+    } else if( salary >= 20000){
         hra = salary*0.25;
         da = salary*0.90;
     }else{
